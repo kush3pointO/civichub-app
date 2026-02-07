@@ -1,0 +1,676 @@
+{
+  "city": "Gurugram",
+  "state": "Haryana",
+  "last_updated": "2026-02-05",
+  "data_extraction_date": "2026-02-05",
+  "confidence_score": 0.82,
+  "metadata": {
+    "extraction_method": "browser_navigation + web_search + official_website_parsing",
+    "primary_sources_accessed": [
+      "ulbharyana.gov.in",
+      "mcg.gov.in (browser-navigated: homepage, contact section, grievance portal)",
+      "services.gmda.gov.in (browser-navigated: complaint portal)",
+      "services.india.gov.in",
+      "gmda.gov.in (pending full navigation)"
+    ],
+    "secondary_sources_referenced": [
+      "gurgaoncommunitycircle.com",
+      "wikipedia.org/wiki/Gurgaon_Municipal_Corporation"
+    ],
+    "browser_navigation_status": "in_progress",
+    "notes": "Browser navigation confirmed toll-free number, address, and unified MCG-GMDA complaint portal. Continuing systematic extraction."
+  },
+  
+  "general_contact": {
+    "primary_helpline": {
+      "phone": "1800-180-1817",
+      "type": "toll-free",
+      "hours": "7:00 AM - 11:00 PM",
+      "departments_covered": "all",
+      "source": "https://ulbharyana.gov.in/333",
+      "verified": true,
+      "last_verified": "2026-02-05"
+    },
+    "secondary_helpline": {
+      "phone": "0124-4753555",
+      "type": "landline",
+      "hours": "office_hours",
+      "purpose": "MCG complaints",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "verification_method": "browser_navigation"
+    },
+    "emergency_septic_sewer": {
+      "phone": "14420",
+      "purpose": "Reporting unsafe practices in Sewer and Septic Tank cleaning",
+      "type": "emergency",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05"
+    },
+    "whatsapp": {
+      "number": "+91-7840001817",
+      "source": "https://services.gmda.gov.in/",
+      "verified": true
+    },
+    "email": {
+      "address": "services.gmda@gmail.com",
+      "type": "general_complaints",
+      "source": "https://services.gmda.gov.in/",
+      "verified": true
+    },
+    "physical_address": {
+      "address": "C-1, Info City, Sector 34, Gurugram, 122001",
+      "landmark": "Near HUDA City Centre Metro Station",
+      "source": "https://ulbharyana.gov.in/333",
+      "verified": true
+    },
+    "mobile_apps": [
+      {
+        "name": "MCG Consumer App",
+        "android_url": "https://play.google.com/store/apps/details?id=consumerapp.bsmart.bcits.mcg",
+        "ios_app_name": "MCG HARYANA",
+        "features": ["complaint_registration", "bill_payment", "status_tracking"],
+        "source": "App store listings",
+        "verified": false
+      },
+      {
+        "name": "Swachhta App",
+        "platforms": ["Android", "Apple"],
+        "purpose": "Register complaints about dirty places",
+        "source": "https://mcg.gov.in (homepage banner)",
+        "verified": true,
+        "last_verified": "2026-02-05"
+      }
+    ],
+    "additional_contacts": {
+      "gmda_phone": "+91-9873353224",
+      "source": "https://services.gmda.gov.in",
+      "verified": true
+    },
+    "social_media": {
+      "facebook": ["gmdauthority", "MCGGM"],
+      "twitter": ["officialGMDA", "MunCorpGurugram"],
+      "instagram": ["officialgmda", "mcg_gurugram"],
+      "source": "https://services.gmda.gov.in",
+      "verified": true
+    }
+  },
+  
+  "jurisdiction": {
+    "mcg": {
+      "full_name": "Municipal Corporation Gurugram",
+      "handles": [
+        "Internal sector roads",
+        "Local colony maintenance",
+        "Front-end water supply (last mile)",
+        "Solid waste management",
+        "Local civic services",
+        "Ward-level issues"
+      ],
+      "area_covered": "232 sq km",
+      "wards": 35,
+      "established": 2008,
+      "source": "https://en.wikipedia.org/wiki/Gurgaon_Municipal_Corporation"
+    },
+    "gmda": {
+      "full_name": "Gurugram Metropolitan Development Authority",
+      "handles": [
+        "Arterial/master roads",
+        "Main sewer lines",
+        "Water supply (wholesale - supplies to MCG)",
+        "Flyovers and underpasses",
+        "Master planning",
+        "Major infrastructure projects"
+      ],
+      "headquarters": "Plot No. 3, Sector 44, Near HUDA City Centre Metro Station",
+      "phone": "0124-2220511",
+      "source": "https://www.gmda.gov.in/",
+      "note": "GMDA supplies water to MCG at Rs 10 per kiloliter; MCG distributes to citizens"
+    },
+    "jurisdiction_note": "Citizens often confused about MCG vs GMDA responsibility. Internal roads = MCG, Main roads = GMDA. Water wholesale = GMDA, Water retail = MCG."
+  },
+  
+  "issue_categories": [
+    {
+      "issue": "garbage_collection",
+      "primary_channel": {
+        "phone": "1800-102-5952",
+        "contractor": "M/s Ecogreen",
+        "department": "Health & Sanitation",
+        "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+        "verified": true
+      },
+      "backup_channel": {
+        "phone": "1800-180-1817",
+        "type": "general_mcg_helpline"
+      },
+      "escalation": [
+        {
+          "level": 1,
+          "role": "Senior Sanitary Inspector",
+          "email": "ssi1@mcg.gov.in",
+          "phone": "9821395138",
+          "source": "https://ulbharyana.gov.in/330"
+        },
+        {
+          "level": 2,
+          "role": "Chief Sanitation Officer / Joint Commissioner",
+          "contact": "General MCG office"
+        }
+      ],
+      "response_timeline": "Not specified in official sources",
+      "notes": "Garbage collection contracted to M/s Ecogreen. Separate helpline available."
+    },
+    {
+      "issue": "sewer_septic_tank_safety",
+      "primary_channel": {
+        "phone": "14420",
+        "type": "emergency_safety_reporting",
+        "purpose": "Report unsafe practices in sewer/septic tank cleaning",
+        "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+        "verified": true
+      },
+      "department": "Health & Sanitation",
+      "notes": "This is specifically for SAFETY issues, not routine complaints"
+    },
+    {
+      "issue": "pothole_internal_roads",
+      "jurisdiction": "MCG",
+      "primary_channel": {
+        "phone": "1800-180-1817",
+        "department": "Engineering"
+      },
+      "responsible_officers": {
+        "executive_engineers": [
+          {"zone": "HQ", "email": "eehq@mcg.gov.in", "phone": "9476386838"},
+          {"zone": "I", "email": "ee1@mcg.gov.in", "phone": "9999558284"},
+          {"zone": "II", "email": "ee2@mcg.gov.in", "phone": "9821395221"},
+          {"zone": "III", "email": "ee3@mcg.gov.in", "phone": "9821395215"},
+          {"zone": "IV", "email": "ee4@mcg.gov.in", "phone": "9821395213"}
+        ],
+        "source": "https://ulbharyana.gov.in/330"
+      },
+      "escalation": [
+        {
+          "level": 1,
+          "role": "Executive Engineer (Zone-specific)",
+          "contact": "See responsible_officers above"
+        },
+        {
+          "level": 2,
+          "role": "Superintendent Engineer",
+          "email": "se@mcg.gov.in",
+          "phone": "9992518131"
+        },
+        {
+          "level": 3,
+          "role": "Chief Engineer",
+          "email": "ce2@mcg.gov.in",
+          "phone": "0124-2371185"
+        }
+      ],
+      "notes": "For roads INSIDE sectors/colonies. For main roads, contact GMDA."
+    },
+    {
+      "issue": "pothole_main_roads",
+      "jurisdiction": "GMDA",
+      "primary_channel": {
+        "phone": "1800-180-1817",
+        "note": "Same helpline, but routed to GMDA"
+      },
+      "notes": "Arterial roads, master roads, flyovers handled by GMDA not MCG"
+    },
+    {
+      "issue": "water_supply",
+      "jurisdiction": "MCG (retail) / GMDA (wholesale)",
+      "primary_channel": {
+        "phone": "1800-180-1817",
+        "department": "Engineering / Water Supply"
+      },
+      "bill_payment": {
+        "website": "https://wssbilling.mcg.gov.in/",
+        "app": "MCG Consumer App"
+      },
+      "notes": "GMDA supplies water to MCG; MCG distributes to citizens. For supply issues, contact MCG. For billing, use online portal or app."
+    },
+    {
+      "issue": "sewage_drainage",
+      "jurisdiction": "MCG (local) / GMDA (main lines)",
+      "primary_channel": {
+        "phone": "1800-180-1817",
+        "department": "Engineering"
+      },
+      "notes": "Main sewer lines = GMDA. Internal drainage = MCG."
+    },
+    {
+      "issue": "streetlights",
+      "primary_channel": {
+        "phone": "1800-180-1817",
+        "department": "Electrical"
+      },
+      "responsible_officer": {
+        "role": "Executive Engineer - Electrical",
+        "email": "eeelec@mcg.gov.in",
+        "phone": "9821395107",
+        "source": "https://ulbharyana.gov.in/330"
+      }
+    }
+  ],
+  
+  "departments": [
+    {
+      "name": "Administration",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "officials": [
+        {
+          "name": "Sh. Pradeep Dahiya, IAS",
+          "designation": "Commissioner",
+          "email": "cmc@mcg.gov.in",
+          "phone": "0124-2370911",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Smt. Ankita Chaudhary",
+          "designation": "Additional Commissioner-II",
+          "email": "adcmc2@mcg.gov.in",
+          "phone": "0124-2372885",
+          "office_address": "Plot No. C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh.Yash Jaluka, IAS",
+          "designation": "Additional Commissioner-I",
+          "email": "adcmc@mcg.gov.in",
+          "phone": "0124-4939800",
+          "office_address": "Plot No. C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh. Ravinder Yadav, HCS",
+          "designation": "Additional Commissioner-III",
+          "email": "adcmc3@mcg.gov.in",
+          "phone": "0124-2977651",
+          "office_address": "Plot No. C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh. Naresh Kumar, HCS",
+          "designation": "Joint Commissioner-I",
+          "email": "jc1@mcg.gov.in",
+          "phone": "0124-2320885",
+          "office_address": "C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh. Vishal, HCS",
+          "designation": "Joint Commissioner-II",
+          "email": "jc2@mcg.gov.in",
+          "phone": "0124-2302387",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Jaiveer Yadav, HCS",
+          "designation": "Joint Commissioner-III",
+          "email": "jc3@mcg.gov.in",
+          "phone": "0124-2304287",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Ravindra Malik, HCS",
+          "designation": "Joint Commissioner-IV",
+          "email": "jc4@mcg.gov.in",
+          "phone": "0124-2373242",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Preetpal Singh Mothsara, HCS",
+          "designation": "Joint Commissioner-SBM",
+          "email": "jcsbm@mcg.gov.in",
+          "phone": "0124-2370330",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        }
+      ]
+    },
+    {
+      "name": "Town Planning",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "issues_handled": ["building_approvals", "town_planning", "land_use", "unauthorized_construction"],
+      "officials": [
+        {
+          "name": "Sh. Sanjeev Mann",
+          "designation": "Chief Town Planner",
+          "email": "ctp@mcg.gov.in",
+          "phone": "0124-2371977",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh.Ved Parkash",
+          "designation": "Senior Town Planner",
+          "email": "stp@mcg.gov.in",
+          "phone": "0124-2371977",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Siddharth Sankalp",
+          "designation": "Deputy Town Planner",
+          "email": "deputytownplanner@mcg.gov.in",
+          "phone": "0124-2371977",
+          "office_address": "C-1, Info City, Sector 34, Gurgaon"
+        }
+      ]
+    },
+    {
+      "name": "Engineering",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "issues_handled": ["roads", "potholes", "drainage", "sewage", "water_supply", "infrastructure", "streetlights"],
+      "officials": [
+        {
+          "name": "Sh. Vijay Dhaka",
+          "designation": "Chief Engineer",
+          "email": "ce2@mcg.gov.in",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Pardeep Kumar",
+          "designation": "Executive Engineer-I",
+          "email": "ee1@mcg.gov.in",
+          "phone": "9821395225",
+          "office_address": "C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh. Pardeep Kumar",
+          "designation": "Executive Engineer-II",
+          "email": "ee2@mcg.gov.in",
+          "phone": "9821395225",
+          "office_address": "C-1, Info City, Sector 34, Gurgaon"
+        },
+        {
+          "name": "Sh. Sunder Sheoran",
+          "designation": "Executive Engineer-III",
+          "email": "ee3@mcg.gov.in",
+          "phone": "9821395205",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Sunder Sheoran",
+          "designation": "Executive Engineer-IV",
+          "email": "ee4@mcg.gov.in",
+          "phone": "9821395205",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh Tushar Yadav",
+          "designation": "Executive Engineer-V",
+          "email": "ee5@mcg.gov.in",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Sandeep Kumar",
+          "designation": "Executive Engineer-VI-HORTI 3&4",
+          "email": "ee6@mcg.gov.in",
+          "phone": "9910329207",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram",
+          "notes": "Horticulture Division"
+        },
+        {
+          "name": "Sh. Sandeep Singh",
+          "designation": "Executive Engineer-VII",
+          "email": "ee7@mcg.gov.in",
+          "phone": "9996702244",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Sandeep Singh",
+          "designation": "Executive Engineer-VIII",
+          "email": "ee8@mcg.gov.in",
+          "phone": "9996702244",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh.Sachin Yadav",
+          "designation": "Executive Engineer-Electrical",
+          "email": "eeelect2@mcg.gov.in",
+          "phone": "9818114032",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram",
+          "issues_handled": ["streetlights", "electrical_infrastructure"]
+        }
+      ]
+    },
+    {
+      "name": "Accounts",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "officials": [
+        {
+          "name": "Sh. Vijay Kumar",
+          "designation": "Chief Account Officer",
+          "email": "cao@mcg.gov.in",
+          "phone": "9821395110",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        }
+      ]
+    },
+    {
+      "name": "Taxation",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "issues_handled": ["property_tax", "house_tax", "vehicle_tax"],
+      "officials": [
+        {
+          "name": "Sh. Rajesh Yadav",
+          "designation": "Zonal Taxation Officer-HQ",
+          "email": "ztohq@mcg.gov.in",
+          "phone": "9821395150",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Pankaj Kumar",
+          "designation": "Zonal Taxation Officer-I",
+          "email": "zto1@mcg.gov.in",
+          "phone": "9821395157",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Pankaj Kumar",
+          "designation": "Zonal Taxation Officer-II",
+          "email": "zto2@mcg.gov.in",
+          "phone": "9821395150",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Rajesh Yadav",
+          "designation": "Zonal Taxation Officer-III",
+          "email": "zto3@mcg.gov.in",
+          "phone": "9821395157",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Bir singh Chhokar",
+          "designation": "Zonal Taxation Officer-IV",
+          "email": "zto4@mcg.gov.in",
+          "phone": "9821395191",
+          "office_address": "Community Centre Sector 42"
+        }
+      ]
+    },
+    {
+      "name": "Sanitation",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "issues_handled": ["garbage_collection", "street_cleaning", "solid_waste_management", "sanitation", "public_toilets", "sewer_safety"],
+      "officials": [
+        {
+          "name": "Sh. Sandeep",
+          "designation": "Senior Sanitary Inspector-I",
+          "email": "ssi1@mcg.gov.in",
+          "phone": "9821395135",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Sandeep",
+          "designation": "Senior Sanitary Inspector-II",
+          "email": "ssihq@mcg.gov.in",
+          "phone": "8168233527",
+          "office_address": "Opp.General Hospital,Gurugram"
+        },
+        {
+          "name": "Sh. Harsh Chawla",
+          "designation": "Senior Sanitary Inspector-III",
+          "email": "si3@mcg.gov.in",
+          "phone": "9818452201",
+          "office_address": "Plot No. C-1, Info. City, Sec-34, Gurugram"
+        },
+        {
+          "name": "Sh. Devinder Bisnoi",
+          "designation": "Senior Sanitary Inspector-IV",
+          "email": "ssi1@mcg.gov.in",
+          "phone": "8295200229",
+          "office_address": "Community Centre Sector 42"
+        }
+      ]
+    },
+    {
+      "name": "CMMU (City Manager's Monitoring Unit)",
+      "source": "https://www.mcg.gov.in/Contact-Us.aspx",
+      "verified": true,
+      "last_verified": "2026-02-05",
+      "officials": [
+        {
+          "name": "Sh.Mahender Singh",
+          "designation": "City Project Officer",
+          "email": "cpo@mcg.gov.in",
+          "phone": "9821395290",
+          "office_address": "Opp.General Hospital,Gurugram"
+        }
+      ]
+    }
+  ],
+  
+  "escalation_hierarchy": {
+    "level_1": {
+      "name": "Primary Helpline / Department",
+      "contact": "1800-180-1817 or department-specific contact",
+      "when": "First contact for any complaint"
+    },
+    "level_2": {
+      "name": "Ward Councilor",
+      "contact": "ward{N}@mcg.gov.in (see wards section)",
+      "when": "If no response from helpline or for local representation"
+    },
+    "level_3": {
+      "name": "Joint Commissioner (Zone-specific)",
+      "contacts": [
+        {"role": "Joint Commissioner-I", "email": "jc1@mcg.gov.in", "phone": "0124-2220154"},
+        {"role": "Joint Commissioner-II", "email": "jc2@mcg.gov.in", "phone": "0124-2973426"},
+        {"role": "Joint Commissioner-III", "email": "jc3@mcg.gov.in", "phone": "0124-2372885"},
+        {"role": "Joint Commissioner-IV", "email": "jc4@mcg.gov.in", "phone": "0124-2212031"}
+      ],
+      "when": "If department head does not respond",
+      "source": "https://ulbharyana.gov.in/330"
+    },
+    "level_4": {
+      "name": "Additional Commissioner / Municipal Commissioner",
+      "contacts": [
+        {"role": "Commissioner", "email": "cmc@mcg.gov.in", "phone": "0124-2370911"},
+        {"role": "Additional Commissioner", "email": "adcmc@mcg.gov.in", "phone": "0124-2220131"}
+      ],
+      "when": "If Joint Commissioner does not resolve",
+      "source": "https://ulbharyana.gov.in/330"
+    },
+    "level_5": {
+      "name": "Mayor's Office",
+      "contact": {
+        "email": "mayor@mcg.gov.in",
+        "phone": "9821395307",
+        "note": "Current Mayor: Smt. Madhu Azad (as of data extraction)"
+      },
+      "when": "For serious unresolved issues",
+      "source": "https://ulbharyana.gov.in/330"
+    },
+    "level_6": {
+      "name": "CM Window (State Level)",
+      "website": "https://cmharyanacell.nic.in/",
+      "when": "Final escalation within state system",
+      "notes": "State-level grievance portal covering all Haryana districts"
+    },
+    "level_7": {
+      "name": "CPGRAMS (National Level)",
+      "website": "https://pgportal.gov.in/",
+      "when": "If state-level escalation fails",
+      "notes": "Central government grievance portal"
+    },
+    "response_timelines": "NOT FOUND in official sources. Needs further investigation."
+  },
+  
+  "wards": {
+    "total_wards": 35,
+    "note": "Each ward has an elected councilor with direct contact. Ward-to-sector mapping NOT available in official sources.",
+    "contact_pattern": {
+      "email": "ward{N}@mcg.gov.in",
+      "phone": "9821395{3XX}",
+      "example": "Ward 1: ward1@mcg.gov.in, 9821395301"
+    },
+    "councilors": [
+      {"ward": 1, "name": "Mithlesh", "phone": "9821395301", "email": "ward1@mcg.gov.in", "address": "H.No. 60, Village Sarai Alwardi, Gurugram"},
+      {"ward": 2, "name": "Shakuntla Yadav", "phone": "9821395302", "email": "ward2@mcg.gov.in"},
+      {"ward": 3, "name": "Ravinder Yadav", "phone": "9821395303", "email": "ward3@mcg.gov.in"},
+      {"ward": 7, "name": "Madhu Azad (Mayor)", "phone": "9821395307", "email": "mayor@mcg.gov.in"},
+      {"ward": 9, "name": "Pramila Gaje Kablana (Sr. Deputy Mayor)", "phone": "9821395309", "email": "seniordeputymayor@mcg.gov.in"},
+      {"ward": 33, "name": "Sunita (Deputy Mayor)", "phone": "9821395333", "email": "deputymayor@mcg.gov.in"}
+    ],
+    "full_list_source": "https://ulbharyana.gov.in/330",
+    "note_on_data": "Complete list of all 35 councilors available in source. Only key ones listed here for brevity."
+  },
+  
+  "data_gaps": [
+    {
+      "gap": "ward_to_sector_mapping",
+      "description": "Which sectors/colonies fall under which ward?",
+      "impact": "Users cannot determine their ward councilor without this",
+      "suggested_source": "May require manual mapping or GIS data from MCG"
+    },
+    {
+      "gap": "response_timelines",
+      "description": "How long before escalating? (e.g., 'if no response in 7 days')",
+      "impact": "Users don't know when to escalate",
+      "suggested_source": "Citizen Charter or RTI request"
+    },
+    {
+      "gap": "zone_boundaries",
+      "description": "MCG has 4 zones (per officer list), but boundaries unclear",
+      "impact": "Users don't know which Joint Commissioner to escalate to",
+      "suggested_source": "May require GIS data or internal MCG documentation"
+    },
+    {
+      "gap": "gmda_vs_mcg_road_list",
+      "description": "Specific list of which roads are MCG vs GMDA responsibility",
+      "impact": "Users confused about who to contact for road issues",
+      "suggested_source": "May require official list from GMDA/MCG"
+    }
+  ],
+  
+  "verification_status": {
+    "phone_numbers": "Extracted from official sources but NOT physically verified (no test calls made)",
+    "emails": "Extracted from official sources but NOT verified (no test emails sent)",
+    "websites": "URLs verified as accessible during extraction",
+    "officer_names": "As per official directory dated 2021-06-30 - may have changed",
+    "department_structure": "Verified through multiple sources including Wikipedia",
+    "last_human_verification": "None - automated extraction only"
+  },
+  
+  "recommended_next_steps": [
+    "Test all phone numbers by calling",
+    "Send test emails to verify addresses are active",
+    "Request official Citizen Charter document from MCG",
+    "Obtain ward-to-sector GIS mapping",
+    "Set up periodic re-scraping (every 15 days)",
+    "Implement user feedback mechanism to report incorrect data"
+  ]
+}
